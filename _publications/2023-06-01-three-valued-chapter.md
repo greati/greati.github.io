@@ -1,7 +1,7 @@
 ---
 layout: publication
 title: "Generating proof systems for three-valued propositional logics"
-where: Coming soon as a book chapter
+where: Handbook of Trivalent Logics (MIT Press)
 date: 2023-06-01
 authors: V. Greati, G. Greco, S. Marcelino, A. Palmigiano, U. Rivieccio
 preprint: "www.arxiv.org/abs/2401.03274"
